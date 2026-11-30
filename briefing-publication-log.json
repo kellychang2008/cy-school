@@ -1,6 +1,64 @@
 {
   "publications": [
     {
+      "issue": 5,
+      "issueDate": "2026-11-30",
+      "title": "讓每個孩子參與，也讓學習歷程看得見",
+      "site": "https://www.cy-edu.com.tw/#news",
+      "commit": "fde886f187190d17a344ef8f31bee63d3f7cad72",
+      "siteVerified": true,
+      "headquartersPost": "https://www.facebook.com/100063753504000/posts/1767728875362212/",
+      "headquartersVerified": true,
+      "branchShares": [
+        {
+          "branch": "longhua",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid021Ka2zcKUFkp3vzyYJd6MDcYSQrNX7XxWWuf3srmP9q3Q3CN2N7SrveLCDjUMMJojl",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "hanmin",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02TfrfPyihhSZArm96XzFnK6PN9VvS9zFdypazURx9fwzv6p1AZZDa6roe6Hv7rspVl&id=61592290187907",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "huashan",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid031jABeQ5jC6e6jeVkf8agzSUDBWUY7RML5TiKMT77Kg4XExSC78jwn1CRiTvM1m5Xl&id=100077420157448",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "xiaogang",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid0Hc2APjoi4siaFDB254TEn1QZf9BBqaXxQ4ca5K3VAxaXQg2YiwTNytiT1Dmp9jafl",
+          "status": "verified_native_share"
+        }
+      ],
+      "sources": [
+        {
+          "title": "高雄融合英語教室研習，關注每位學生的參與",
+          "text": "高雄市英語教育資源中心11月11日公告，11月25日安排Judit Kormos線上工作坊，主題包含神經多樣性學生支持、多模態互動與融合活動設計。本則追蹤觀察週內的公告活動時程，未確認實際出席或研習成果。",
+          "view": "同一個口說任務可提供圖片、句型與分段指令，讓不同需求的孩子都有開始練習的入口；調整後仍要觀察個別反應。",
+          "src": "高雄市英語教育資源中心｜公告11/11；活動2026/11/25",
+          "url": "https://english.kh.edu.tw/announcement/606"
+        },
+        {
+          "title": "AI融入教學，要保留學生自己的思考歷程",
+          "text": "東吳大學11月24日報導本學期三場教師成長講座，涵蓋永續課程、AI教學模式與跨域學習。報導提醒教師以學習目標為核心，關注資訊正確性、學術倫理及科技依賴；這是校方的講座整理，並非英語學習成效實驗。",
+          "view": "讓AI協助產出練習後，可請學生說明選字或修改理由，再由老師覆核。留下原稿、修訂與解釋，才看得見學生學了什麼。",
+          "src": "東吳大學｜發布2026/11/24",
+          "url": "https://news.scu.edu.tw/news/394288"
+        },
+        {
+          "title": "本週英語測驗追蹤，專案場次與公開場次要分清",
+          "text": "LTTC於10月15日公布的11月活動表，列有11月25、26日「小學英檢」竹林小學專案，以及11月29日培力英檢聽讀與劍橋兒童英語認證。此處核對既有公告在觀察週的時程，不代表這些場次仍可報名，也不推定如期完成。",
+          "view": "向家長說明檢定時，先核對測驗名稱、適合程度與報名對象，尤其不要把校內專案說成人人都能報名的公開考試。",
+          "src": "LTTC｜公告2026/10/15；場次11/25、26、29",
+          "url": "https://www.lttc.ntu.edu.tw/tw/news/a2Bb7e1e12aA"
+        }
+      ],
+      "automationId": "automation-2",
+      "failures": [],
+      "notes": "本機為唯讀，紀錄保存在repo；官網已確認日期、標題、三來源及桌面排版，完整保留前4期。Facebook only，未發IG/LINE/限時動態，未投廣告。"
+    },
+    {
       "issue": 4,
       "issueDate": "2026-11-23",
       "title": "讓 AI 融入教學，也讓口說練習留下成果",
