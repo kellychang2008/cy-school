@@ -1,6 +1,57 @@
 {
   "publications": [
     {
+      "date": "2026-12-02",
+      "title": "全民英檢怎麼教？初級題型拆解與老師最常講錯的 3 種題目",
+      "articleUrl": "https://www.cy-edu.com.tw/blog-gept-elementary-question-types.html",
+      "articleCommit": "f686d2fd73ed5a160884eeaadc5fc56e5720f2c0",
+      "deploymentCommit": "320860905e5ae4fe483085905e3068b25e714f8c",
+      "website": {
+        "status": "verified",
+        "checks": [
+          "公開全文、作者日期、官方來源、內鏈",
+          "blog列表、首頁卡片及第5期快報保留",
+          "公開sitemap、robots允許索引、canonical及Article/Breadcrumb JSON-LD",
+          "桌面目視正常"
+        ],
+        "mobile": "未完成：viewport設定375x812後實際innerWidth仍2560，已重設"
+      },
+      "headquarters": {
+        "status": "verified",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02UtQczcCQwjZHxNT1HNhmUcgatqPFU42reGM931MsgmdSWfsfp669Mq5VLJ6MWfCAl&id=100063753504000"
+      },
+      "branches": {
+        "xiaogang": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid02oGdHKFg6ce8VBv9y9yqRFpnDhYRMwNkepFqpvGDb4Qq8rjs49Lh6gFmDUrNTeiGEl"
+        },
+        "huashan": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0tWZMhGMwrxyjVyCawy1nCAQ4QvCoTiNUo29qhQ6F6DhySpUR5H359AdMQaqydhuul&id=100077420157448"
+        },
+        "longhua": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid0daxbavLFbsjPv2pvSY5348v1uCAM6q3gmvDi3TcmRZgrUPSzL228xarqBdRcEjKJl"
+        },
+        "hanmin": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0LsB2HEHZgaa1Sdiki7NNyYbq9r2FYL7tNvtwxx48Zjb7LrFV5y39DZB49VZxsiTDl&id=61592290187907"
+        }
+      },
+      "status": "published_website_and_all_facebook_destinations",
+      "limitations": [
+        "手機版目視驗證未完成：瀏覽器viewport override未實際生效，沿用既有blog.css響應式版型。"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gept.org.tw/Exam_intro/t01_introduction.asp",
+          "accessed": "2026-12-02",
+          "publishedDate": "官方頁未標示"
+        }
+      ],
+      "notes": "原創正文約1378中文字；Facebook only，未投廣告、未發IG/LINE/限時動態。"
+    },
+    {
       "date": "2026-11-18",
       "title": "合作開班前，補習班要先準備好的 5 件事",
       "articleUrl": "https://www.cy-edu.com.tw/blog-gept-class-preparation.html",
