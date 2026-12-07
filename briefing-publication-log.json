@@ -1,6 +1,64 @@
 {
   "publications": [
     {
+      "issue": 6,
+      "issueDate": "2026-12-07",
+      "title": "把 AI 備課接上回饋，讓練習有下一步",
+      "site": "https://www.cy-edu.com.tw/#news",
+      "commit": "c9e36c21d212c2fa58b254950b9c813b28b3ee25",
+      "siteVerified": true,
+      "headquartersPost": "https://www.facebook.com/100063753504000/posts/1776685984466501/",
+      "headquartersVerified": true,
+      "branchShares": [
+        {
+          "branch": "hanmin",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0hRKB2CT6eAQXNAEScaEcTHG2jg7WVrSj3wFMiDdqRA4h5mpxujjnsGeY8GV7xEwal&id=61592290187907",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "huashan",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02BKhTNJECJryBicH8cgDFtWasGVWAFFrN2y22m3yxLKQdbhqHR8dwSx5XmLoKHGKVl&id=100077420157448",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "xiaogang",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid0DUxrMDSxRTUyhrd8GQeHYvws1DqgmYtr4b8TFgiTKdvbjVtKt1RcCrdKea6obmSPl",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "longhua",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid02arH8wsHG8KfMEPF2ahDBQ3W4yxp7wKRGbowyJuPT4CcWmj4kWfym7NTHmAZALYHPl",
+          "status": "verified_native_share"
+        }
+      ],
+      "sources": [
+        {
+          "title": "國小英語AI備課，從診斷到訂正串成流程",
+          "text": "桃園市國教地方輔導團12月3日刊出工作坊成果，記載12月2日在普仁國小辦理英語數位教學研習，內容串接課前診斷、情境學習單與課後AI訂正。這是主辦端成果紀錄，不是獨立的學習成效研究。",
+          "view": "先選一個班級痛點，試走「診斷、任務、回饋、再練」四步。AI產出的英文、答案與難度，仍由老師逐項覆核。",
+          "src": "桃園市國教地方輔導團｜發布12/3；活動2026/12/2",
+          "url": "https://cttg.tyc.edu.tw/act-3-info.aspx?d=7ECA93A7BFE63AC2"
+        },
+        {
+          "title": "臺南護專轉知AI教與學研討會，12月9日截止報名",
+          "text": "臺南護專教師發展中心12月3日轉知亞洲大學12月23日研討會，主題涵蓋AI能力、教學設計與評量改革，提供實體及Teams線上參與，公告報名截止為12月9日15:00。參加資格與錄取情況請再向主辦單位核對。",
+          "view": "師培研習可帶著一份現有英語任務參與，回來修訂評量方式，再用學生實際作品檢視調整是否有幫助。",
+          "src": "臺南護專｜轉知2026/12/3；活動12/23、報名至12/9",
+          "url": "https://www.ntin.edu.tw/news_detail_embedded.aspx?id=53764"
+        },
+        {
+          "title": "12月英語測驗與課程時程，先核對再安排",
+          "text": "LTTC於11月13日公告的12月活動表，列有12月1日英語半日密集班開課、12月5日劍橋國際英語認證；另預告12月13日全民英檢高級說寫。此處追蹤觀察週的既有時程及後續安排，不代表已確認開課、施測或仍可報名。",
+          "view": "年底排課先分清測驗級數、課程對象與報名截止，別把不同英語認證當成同一條進度。孩子的練習目標仍應依程度安排。",
+          "src": "LTTC｜公告2026/11/13；追蹤12/1、5，預告12/13",
+          "url": "https://www.lttc.ntu.edu.tw/tw/news/D6A521790C9e"
+        }
+      ],
+      "automationId": "automation-2",
+      "failures": [],
+      "notes": "官網公開日期標題來源已驗證；保留前5期及既有部落格。Facebook only；未發IG/LINE/限時動態，未投廣告。本機唯讀，完整紀錄存repo。"
+    },
+    {
       "issue": 5,
       "issueDate": "2026-11-30",
       "title": "讓每個孩子參與，也讓學習歷程看得見",
