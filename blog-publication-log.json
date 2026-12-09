@@ -1,6 +1,57 @@
 {
   "publications": [
     {
+      "date": "2026-12-09",
+      "title": "口說與寫作批改，怎麼做才不累死老師",
+      "articleUrl": "https://www.cy-edu.com.tw/blog-speaking-writing-feedback.html",
+      "articleCommit": "20780989b8a49c99af7170f171b327f169a3f327",
+      "deploymentCommit": "e7e7c97cce6865e43f55cedf5a7548cfc83fab9b",
+      "website": {
+        "status": "verified",
+        "checks": [
+          "公開全文、作者日期、GEPT來源及教學內鏈",
+          "blog列表與首頁新文卡，保留第6期快報與舊文",
+          "公開sitemap、robots允許、單一H1、canonical、Article/Breadcrumb JSON-LD",
+          "桌面目視正常"
+        ],
+        "mobile": "未完成：viewport375x812設定未實際生效，innerWidth仍2560，已重設"
+      },
+      "headquarters": {
+        "status": "verified",
+        "url": "https://www.facebook.com/100063753504000/posts/1779325370869229/"
+      },
+      "branches": {
+        "longhua": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid02qvHgQHhoYjSjKT1tHy1rYM1Ap6KN6uwH86FMxGoVHfrXLgbY6YPGJsSFi7CSoVu4l"
+        },
+        "huashan": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0KYqecgV1JmDznMqVbxDeVPSuTBrMhUvUM7PBvTBXze36vBTgqmb7VCGKsK28PnVMl&id=100077420157448"
+        },
+        "xiaogang": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid024ySgHqpZCzzbjrEHUgegqPQtce3DVeUUhwGtE1NQJA9yaspUqk5aF31ZNBcj9AV3l"
+        },
+        "hanmin": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02aLFJyqeYM3Hx7v5rPktCM1BTXwCZWf4womwSaBoTJVevhRpEw1PCP8foMcGzugaml&id=61592290187907"
+        }
+      },
+      "status": "published_website_and_all_facebook_destinations",
+      "limitations": [
+        "手機版目視驗證未完成：瀏覽器viewport設定未生效，沿用既有blog.css響應式版型。"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gept.org.tw/Exam_intro/t01_introduction.asp",
+          "accessed": "2026-12-09",
+          "publishedDate": "官方頁未標示"
+        }
+      ],
+      "notes": "原創正文約1579中文字。Facebook only，未發IG/LINE/限時動態，未投廣告。"
+    },
+    {
       "date": "2026-12-02",
       "title": "全民英檢怎麼教？初級題型拆解與老師最常講錯的 3 種題目",
       "articleUrl": "https://www.cy-edu.com.tw/blog-gept-elementary-question-types.html",
