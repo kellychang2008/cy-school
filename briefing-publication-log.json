@@ -1,6 +1,64 @@
 {
   "publications": [
     {
+      "issue": 7,
+      "issueDate": "2026-12-14",
+      "title": "讓英語能力走進交流，讓教學改變有跡可循",
+      "site": "https://www.cy-edu.com.tw/#news",
+      "commit": "0af11c1672f360bcd068a25aab55610a08fffce5",
+      "siteVerified": true,
+      "headquartersPost": "https://www.facebook.com/100063753504000/posts/1785750293560070/",
+      "headquartersVerified": true,
+      "branchShares": [
+        {
+          "branch": "hanmin",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02XVnB62rZFwpYqfmFjnbuJfsEeoNkhRzs6jn81bbos3mQcPtENXBFyfK9RpWotY9tl&id=61592290187907",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "huashan",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0vX6L7Gu5s6VnmNY9ovkJwd9XDTKNdroSV1QtZPdEzPqEGQJnp2L4GJk8mKnTWTcvl&id=100077420157448",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "xiaogang",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid0gAarRaCCk29GbeE13xgrpukUU1Mgy8V6GZggwp4CmvMx8pgmZg29oEx1T5udP4iol",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "longhua",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid0G1kDkiZxi115jXmafQTvo8cnXt5KAspGtudGYRcG54T5Aw58hjmmPghSZTX7bz2nl",
+          "status": "verified_native_share"
+        }
+      ],
+      "sources": [
+        {
+          "title": "外交小尖兵說明會將登場，英檢能力接上國際交流",
+          "text": "靜修中學12月7日轉知教育部與外交部的2027年世界領航營：對象為高中一、二年級及五專一至三年級學生，須有CEFR B1英文檢定證明。12月22日16:30辦線上說明會，報名至12月18日15:00或額滿；營隊報名則在2027年3月15日至4月29日。",
+          "view": "把英檢目標連到實際溝通任務：用英文介紹家鄉、提問與回應。取得檢定證明仍需核對採認種類及標準，不能視為錄取保證。",
+          "src": "靜修中學轉知｜2026/12/7；說明會12/22、報名至12/18",
+          "url": "https://www.bish.tp.edu.tw/data.php?id=13983&tpl=3"
+        },
+        {
+          "title": "教學創新徵件公布，從課堂問題驗證學習成果",
+          "text": "教育部良師藝友平臺12月11日公布中小學教師教學創新行動計畫申請文件，聚焦人權教育、社會情緒學習與美感教育，2027年1月1日至2月18日線上申請，須上傳計畫、授課及資格等文件。",
+          "view": "英語教學也可先鎖定一個可觀察的問題，例如孩子不敢開口，再安排任務與前後作品比較。此計畫屬中小學教師徵件，補教老師須依正式資格核對，不應當作補習班可直接申請的補助。",
+          "src": "教育部良師藝友｜發布2026/12/11；2027/1/1–2/18申請",
+          "url": "https://teachernet.moe.edu.tw/news/094zd7qs71U4"
+        },
+        {
+          "title": "高科大AI行政研習，讓例行流程有清楚的覆核點",
+          "text": "高科大12月8日公告Gemini線上實作研習，初、進階班分別在12月23、30日13:30–16:30，涵蓋文書、會議紀錄與例行流程自動化。主要對象為校內行政同仁，也歡迎老師及學生；公告報名至12月21日13:00。",
+          "view": "補習班可先挑一項例行工作寫清楚步驟，例如每週教學紀錄彙整，保留老師覆核與發布確認。研習公告不等於外校或補教人員皆可報名，資格仍向主辦方確認。",
+          "src": "高雄科技大學｜發布2026/12/8；研習12/23、30",
+          "url": "https://higheredu.nkust.edu.tw/event/1489"
+        }
+      ],
+      "automationId": "automation-2",
+      "failures": [],
+      "notes": "官網公開日期、標題與三來源已驗證；完整保留前6期和部落格。總部Facebook已發布，四校身分和最新動態逐一查重後原生分享並確認本期期數與來源。未發IG/LINE/限時動態、未投廣告。本機唯讀，紀錄存repo。"
+    },
+    {
       "issue": 6,
       "issueDate": "2026-12-07",
       "title": "把 AI 備課接上回饋，讓練習有下一步",
