@@ -1,6 +1,52 @@
 {
   "publications": [
     {
+      "date": "2026-12-16",
+      "title": "英文老師試教怎麼評？15分鐘觀課表與具體回饋示例",
+      "articleUrl": "https://www.cy-edu.com.tw/blog-english-teacher-demo-lesson.html",
+      "articleCommit": "b02199132bb85e3049542a365859fd197ecfd3c0",
+      "deploymentCommit": "1b50556391793aa26a1218e326f49df8c9781115",
+      "website": {
+        "status": "verified",
+        "checks": [
+          "公開全文、作者日期、單一H1及原創自編觀課表",
+          "獨特title/description、canonical、OG、Article/Breadcrumb JSON-LD與可見內容一致",
+          "部落格列表、首頁卡片與第7期快報保留",
+          "公開sitemap、robots允許索引、教學文章與師培諮詢內鏈",
+          "桌面目視正常"
+        ],
+        "mobile": "未完成：設定375x812後實際innerWidth1251、clientWidth1236，已重設；無法宣稱手機目視已驗證"
+      },
+      "headquarters": {
+        "status": "verified",
+        "url": "https://www.facebook.com/100063753504000/posts/1788224136646019/"
+      },
+      "branches": {
+        "longhua": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid06i95d3Lq9hCvrkZk2uoAQKELCnrb271M9vkqtR7uBNxUAmFaR7ewh1NDDMqhHkggl"
+        },
+        "huashan": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02rJa5QkRjVQWQw9xbGTMdkYt5N7sRk8vMjSJZyADTZuNnHeAYb3sbY611TydbuRmfl&id=100077420157448"
+        },
+        "xiaogang": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid025NvkWXr1N3HXV17kPcJ9Q4746yejEex4NCDevysB3BUoQ1ny4KrdPvLKv5oxwy44l"
+        },
+        "hanmin": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0s8JBAY9QcztbxSnYz6hpfV7xKry1D1ivsWoK9sS3gxiA516pEv3zCeNZdyNC9Zjql&id=61592290187907"
+        }
+      },
+      "status": "published_website_and_all_facebook_destinations",
+      "limitations": [
+        "手機尺寸設定未實際生效，手機目視驗證未完成；沿用既有響應式blog.css。"
+      ],
+      "sources": [],
+      "notes": "原創正文約1578中文字；師培觀課自編建議，不涉及考試題型或官方評分規則。Facebook only，未發IG/LINE/限時動態，未投廣告。四校先查重、確認分享身分、逐校讀取上線結果並保存永久連結。"
+    },
+    {
       "date": "2026-12-09",
       "title": "口說與寫作批改，怎麼做才不累死老師",
       "articleUrl": "https://www.cy-edu.com.tw/blog-speaking-writing-feedback.html",
