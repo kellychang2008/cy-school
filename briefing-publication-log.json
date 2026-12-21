@@ -1,6 +1,65 @@
 {
   "publications": [
     {
+      "issue": 8,
+      "issueDate": "2026-12-21",
+      "title": "讓師培走進課堂，讓 AI 流程有老師把關",
+      "site": "https://www.cy-edu.com.tw/#news",
+      "commit": "de1d9a01887ac2655c9c2ed1894887cdace5c6d7",
+      "followupCommit": "365a999c010d30903c86857eb11bdfc5e6192bb6",
+      "siteVerified": true,
+      "headquartersPost": "https://www.facebook.com/100063753504000/posts/1794223432712756/",
+      "headquartersVerified": true,
+      "branchShares": [
+        {
+          "branch": "hanmin",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0cQiMD8cdMyztA7z28uwx8h6KXZCz4Wexm8WJ73RyFwtFuahXcApLfFp3uNEHzGgwl&id=61592290187907",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "huashan",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02UhH8PaZpQEkACEaai8LJYukXfjdaFhUy8scf1mqZeLjeXVhkkaPpvnZbpGbCz2v5l&id=100077420157448",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "xiaogang",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid0j4dwzPzo4DZpNta9faKcGYwrJbH5PsWawG7Aq4jJPGwRRMBigd8Rxzk7VCV5M86l",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "longhua",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid02BdQ65qHhVpi5JaYu1qNu839WrGNzbTxbRPW1TVcMZHQBkpaoxJ9XKWxoRPARam37l",
+          "status": "verified_native_share"
+        }
+      ],
+      "sources": [
+        {
+          "title": "新北雙語論壇示範微課堂，師培重點回到學習任務",
+          "text": "新北市教育局12月18日發布雙語教育論壇成果，表示四年累計培育241名雙語教師，當日由9位教師示範跨學科微課堂。這是教育局公布的培訓與交流紀錄，並非學生學習成效比較研究。",
+          "view": "英語課可先訂一個能觀察的任務，再安排簡短示範、學生練習與回饋。觀課時記錄孩子完成了什麼，避免只看老師用了多少英文。",
+          "src": "新北市教育局｜發布及活動2026/12/18",
+          "url": "https://www.ntpc.edu.tw/home.jsp?id=d127e0ce0f4f407b&act=be4f48068b2b0031&dataserno=22d10b93fc2f7ea0a1fe8f4b46da898b"
+        },
+        {
+          "title": "國小英語增能研習轉知，寒暑假進修先核對場次",
+          "text": "臺中市永隆國小12月18日轉知115學年度國小英語教育增能研習計畫，內容涉及議題、科技資源與教學活動設計，請參加者至全國教師在職進修資訊網報名。各場主題與時間須依附件查核；公告顯示期間不是研習日期。",
+          "view": "老師可帶著一份現有教案選研習，回來修改其中一個活動，再用學生作品檢視調整。補教老師是否可參加，須先向主辦方確認資格。",
+          "src": "永隆國小轉知臺中市計畫｜公告更新2026/12/18",
+          "url": "https://school.tc.edu.tw/open-message/064752/view-news/11932"
+        },
+        {
+          "title": "高科大招募AI Agent種子教師，培訓銜接課程實作",
+          "text": "高科大12月16日公告AI Agent種子教師工作坊，排定2027年1月13日09:00–16:00於建工校區辦理，限該校專任（案）教師50名，報名至1月4日13:00。公告要求完成培訓後將所學開課或融入既有課程。",
+          "view": "英語備課導入自動流程，也可先從單一任務開始：寫清輸入、預期產出與老師覆核點，再試用。這是簡誼的延伸建議，不代表工作坊對外招生或已證明英語教學成效。",
+          "src": "高雄科技大學｜發布2026/12/16；研習2027/1/13",
+          "url": "https://higheredu.nkust.edu.tw/event/1491"
+        }
+      ],
+      "automationId": "automation-2",
+      "failures": [],
+      "notes": "三原始來源已透過官方瀏覽器實讀核對（web工具部分返回舊快取）；官網第8期日期標題來源已實讀。保留前7期與部落格；順修12/16首頁文章卡片缺少的標記，公開頁已確認恢復為全文連結。四校逐一查重、核對身分及分享結果並保存永久連結。Facebook only，未發IG/LINE/限時動態、未投廣告。本機唯讀，完整紀錄存repo。"
+    },
+    {
       "issue": 7,
       "issueDate": "2026-12-14",
       "title": "讓英語能力走進交流，讓教學改變有跡可循",
