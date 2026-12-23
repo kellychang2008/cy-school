@@ -1,6 +1,54 @@
 {
   "publications": [
     {
+      "date": "2026-12-23",
+      "title": "孩子上美語課不開口怎麼辦？從指認到兩人對話的課堂步驟",
+      "articleUrl": "https://www.cy-edu.com.tw/blog-kids-english-speaking-steps.html",
+      "articleCommit": "d813fba9a11139b59e526320ca985d08ac4e08d4",
+      "deploymentCommit": "e845b5bbfc6f14bbd5071a70cd4265fffa551c4c",
+      "website": {
+        "status": "verified",
+        "checks": [
+          "公開全文與作者日期、1523中文字原創自編活動觀察表",
+          "獨特title/description、canonical、OG、單一H1與Article/Breadcrumb JSON-LD",
+          "公開blog列表與首頁全文卡片，第8期快報保留",
+          "公開sitemap新文URL與2026-12-23日期、robots允許索引",
+          "相關教學文章及師培諮詢內鏈，桌面目視正常"
+        ],
+        "mobile": "未完成：375x812設定未生效，實際innerWidth1274、scrollWidth1259，已重設"
+      },
+      "headquarters": {
+        "status": "verified",
+        "url": "https://www.facebook.com/104809094895067_1796800739121692",
+        "connectorPostId": "6b2b2491c8d792118447bc0d",
+        "connectorJobId": "job_post_6b2b2491c8d792118447bc0d"
+      },
+      "branches": {
+        "longhua": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid035RmaUTgnnSftbyPctkvZVxDCZrgD5s7tyNQ4QR4xMW2xWKNgWo61hXbuUG7i4Uinl"
+        },
+        "huashan": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02UR1Qf62hbC38HzXMWFAUxZVx1Dy66esgszmYHhmG4iUfdu5JMZbJk4zwti1QXyBvl&id=100077420157448"
+        },
+        "xiaogang": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid02Yh2NSafykpjovfEzfNrJc6AP38M2VgPg55o9BrUEK9AkpQoA4mF3DMMqhTQzHuDYl"
+        },
+        "hanmin": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0VjwYyEo3vtVqPXrjnUXHS5N3AUbvNkm9Exs9KAJ8L9HLnrJf7Hd69z8Lur39eWpl&id=61592290187907"
+        }
+      },
+      "status": "published_website_and_all_facebook_destinations",
+      "limitations": [
+        "手機viewport設定未實際生效，手機目視驗證未完成；沿用既有響應式blog.css。"
+      ],
+      "sources": [],
+      "notes": "兒童美語自編活動建議，不涉及檢定題型或官方評分規則。總部經Zernio單一Facebook連線發布並確認job succeeded與published，原文實讀確認全文URL。四校逐一查重，核對分享對話框身分後原生分享，已讀各校文章標題及總部來源並取得永久連結。未發IG/LINE、未投廣告。"
+    },
+    {
       "date": "2026-12-16",
       "title": "英文老師試教怎麼評？15分鐘觀課表與具體回饋示例",
       "articleUrl": "https://www.cy-edu.com.tw/blog-english-teacher-demo-lesson.html",
