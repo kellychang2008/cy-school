@@ -1,6 +1,65 @@
 {
   "publications": [
     {
+      "issue": 9,
+      "issueDate": "2026-12-28",
+      "title": "把節慶互動留成作品，把新學期準備說清楚",
+      "site": "https://www.cy-edu.com.tw/#news",
+      "commit": "73bd3fac79258082771062c826758548fc8e5787",
+      "siteVerified": true,
+      "headquartersPost": "https://www.facebook.com/104809094895067_1802824721852627",
+      "headquartersVerified": true,
+      "zernioPostId": "6b31e05ddb328269607ac8eb",
+      "branchShares": [
+        {
+          "branch": "hanmin",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid031cx2VK6CVrrZq6Bc2D9qBxV8tmSLzQE6xwpPMcsW9riChCerd18obycwc2vyTUSZl&id=61592290187907",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "huashan",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02mDpXckGj6ZyNuuX6ka5PHyBNcpvbTSfrAf6xRc3oocaL9TX6Bb9dkrp8FAfbWQD3l&id=100077420157448",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "xiaogang",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid02jhgpFxZW4bFp2T5sRHzRuK1mHyku2mQTYR2NXekbBSH1DNPHS5x7XJMA2fTZF1c3l",
+          "status": "verified_native_share"
+        },
+        {
+          "branch": "longhua",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid0DuDi5ZGeBrfkEHj6WpetTEqdzyQbVteMdvQ8NW6V8RxsCZ4989BqZaput2Z2e7Y4l",
+          "status": "verified_native_share"
+        }
+      ],
+      "sources": [
+        {
+          "title": "新竹英語日串聯家庭任務，活動後留下表達作品",
+          "text": "新竹市教育新聞網12月24日刊出三民國小英語日消息，活動包含線索解謎、英語祝福牆及家庭參與，公告截止為12月25日。本則回顧活動設計，不作為目前仍可參加的邀請，也不把參與人次當作學習成效。",
+          "view": "節慶活動可留下孩子自己寫的祝福或短錄音，節後再換情境練一次。先訂一項能觀察的表達目標，讓熱鬧活動接上日常教學。",
+          "src": "新竹市教育新聞網／三民國小｜發布2026/12/24；活動至12/25",
+          "url": "https://schnews.hc.edu.tw/News/Details/222645"
+        },
+        {
+          "title": "臺師大六藝講會談AI與EMI，12月31日截止報名",
+          "text": "臺東大學12月24日更新轉知臺師大六藝講會訊息；主辦頁確認活動於2027年1月6日09:00–17:00以Google Meet舉行，涵蓋AI融入專業教學、師培與EMI。開放全國大專校院教師報名，截止12月31日17:00，承辦方保留審核權。",
+          "view": "英語老師進修時可帶一份現有任務，檢視AI幫了哪一步、學生仍需自己完成什麼。補教教師是否符合參加資格，應先向主辦方確認。",
+          "src": "臺東大學轉知更新2026/12/24；臺師大主辦頁｜活動2027/1/6",
+          "url": "https://ctld.ntnu.edu.tw/115-1_6e"
+        },
+        {
+          "title": "實踐高雄校區更新英語課選課說明，先核對課程與名額",
+          "text": "實踐大學高雄校區語言中心12月23日更新115學年度第二學期全校性英語文素養導向課程說明，列出開課時段、志願序登記及即時加退選方式，達人數上限的課程無法加選。這是校內修課資訊，不是兒童或社區公開招生。",
+          "view": "補習班規劃新學期，也可把程度、時段與可容納人數寫成清楚的選班表。課程名稱之外，再說明實際任務與程度銜接，減少家長選班時的猜測。",
+          "src": "實踐大學高雄校區語言中心｜更新2026/12/23；115-2修課資訊",
+          "url": "https://lc.kh.usc.edu.tw/p/404-1020-55917.php?Lang=zh-tw"
+        }
+      ],
+      "automationId": "automation-2",
+      "failures": [],
+      "notes": "公開官網已實讀核對第9期日期、標題與三來源；保留前8期與12/23部落格卡片。總部透過Zernio發布後確認published並實讀原文；四校核對粉專身分與分享對話框，逐一原生分享，於各校最新貼文驗證本期期數與總部來源並保存永久連結。僅Facebook，未投廣告、未發IG或LINE。本機唯讀，紀錄保存repo。"
+    },
+    {
       "issue": 8,
       "issueDate": "2026-12-21",
       "title": "讓師培走進課堂，讓 AI 流程有老師把關",
