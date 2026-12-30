@@ -1,6 +1,54 @@
 {
   "publications": [
     {
+      "date": "2026-12-30",
+      "title": "美語體驗課後怎麼回覆家長？三步追蹤與課程建議表",
+      "articleUrl": "https://www.cy-edu.com.tw/blog-english-trial-class-follow-up.html",
+      "articleCommit": "2cded6086765ca6b34cba38812ba26b90fd19fd9",
+      "deploymentCommit": "d26b1999e5e0f0eb0bdbf09bc394576fde89ea2f",
+      "website": {
+        "status": "verified",
+        "checks": [
+          "公開全文、作者日期、原創自編流程與課程建議表約1515中文字",
+          "單一H1、獨特title/description、canonical、OG及Article/Breadcrumb JSON-LD",
+          "公開blog列表及首頁新文卡片、第9期快報保留",
+          "公開sitemap 2026-12-30新文URL及robots允許索引",
+          "相關文章、師培、開班諮詢內鏈與桌面目視正常"
+        ],
+        "mobile": "未完成：設定375x812未生效，實際innerWidth1279、clientWidth與scrollWidth1264，已重設"
+      },
+      "headquarters": {
+        "status": "verified",
+        "url": "https://www.facebook.com/104809094895067_1805025584965874",
+        "connectorPostId": "6b346abba4b7c8ca6fa2de6f",
+        "connectorJobId": "job_post_6b346abba4b7c8ca6fa2de6f"
+      },
+      "branches": {
+        "longhua": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/ahb4312/posts/pfbid0211naSDXLMWTagpA6Qjz4TdEnPHvfNgzcfLFKLBReTnKmmres9Gka1Toy2VW1rM6ql"
+        },
+        "huashan": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02q7n1WY6da4evzQHNghr8dn724S1p5iAfNoHnQPkuTDUC5NKieteZ3aVibeBwQoawl&id=100077420157448"
+        },
+        "xiaogang": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/chienyi.english/posts/pfbid0sA41zV1pGMbbbX7cR1ufsb24kBECkAcDZJbLJdarXNvx9xwQ5vESHGsp9TJUBuU1l"
+        },
+        "hanmin": {
+          "status": "verified_native_share",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02DS8sR1kmspygYkQJ5kEPFKa6JasKAE2yTKAYQgwYzsRLGww8vXeihfJXT9QmUtdjl&id=61592290187907"
+        }
+      },
+      "status": "published_website_and_all_facebook_destinations",
+      "limitations": [
+        "手機viewport設定未生效，手機目視驗證未完成；沿用既有響應式blog.css。"
+      ],
+      "sources": [],
+      "notes": "補習班經營原創自編流程，不涉及檢定規則或研究結論。官網驗證上線後才發布總部，連接工具確認published，官方介面展開閱讀摘要與文章預覽。四校先查重，核對分享對話框身分後原生分享，再確認新文標題與總部來源，點時間取得永久連結。僅Facebook，未投廣告、未發IG或LINE。"
+    },
+    {
       "date": "2026-12-23",
       "title": "孩子上美語課不開口怎麼辦？從指認到兩人對話的課堂步驟",
       "articleUrl": "https://www.cy-edu.com.tw/blog-kids-english-speaking-steps.html",
